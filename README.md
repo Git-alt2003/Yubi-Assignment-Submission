@@ -85,7 +85,7 @@ npx tsx src/cli/index.ts benchmark 200
 
 ## Uploading to Your GitHub Repository
 
-1. Update `[Your Full Name]`, `[College Name | Roll Number]`, and `[GitHub Repository Link]` in `SUBMISSION.md`.
+1. Update `[Deshdeep Negi]`, `[VIT Bhopal | 23BAI11333]`, and `[https://github.com/Git-alt2003/Yubi-Assignment-Submission]` in `SUBMISSION.md`.
 2. Initialize Git, commit, and push to your public GitHub repository:
 
 ```bash
