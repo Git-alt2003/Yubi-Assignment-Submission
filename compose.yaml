@@ -1,0 +1,7 @@
+services:
+  precisionbond:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    network_mode: "none"
+    read_only: false

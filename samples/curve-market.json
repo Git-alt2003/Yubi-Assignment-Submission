@@ -1,0 +1,29 @@
+{
+  "description": "Synthetic continuous zero-coupon yield curve and term sheets",
+  "curve": [
+    { "tenorYears": 0.25, "zeroRate": 0.0635, "label": "3M" },
+    { "tenorYears": 0.5, "zeroRate": 0.0648, "label": "6M" },
+    { "tenorYears": 1.0, "zeroRate": 0.0662, "label": "1Y" },
+    { "tenorYears": 2.0, "zeroRate": 0.0674, "label": "2Y" },
+    { "tenorYears": 5.0, "zeroRate": 0.0698, "label": "5Y" },
+    { "tenorYears": 10.0, "zeroRate": 0.0724, "label": "10Y" }
+  ],
+  "bonds": [
+    {
+      "id": "SYN-IN-10Y-718",
+      "name": "7.18% Sovereign Benchmark 2033",
+      "isin": "IN0020230085",
+      "currency": "INR",
+      "faceValue": 1000,
+      "couponRate": 0.0718,
+      "frequency": 2,
+      "dayCount": "ACT/ACT_ICMA",
+      "businessDayConvention": "MODIFIED_FOLLOWING",
+      "issueDate": "2023-08-14",
+      "maturityDate": "2033-08-14",
+      "settlementDate": "2026-12-07",
+      "eomRule": true,
+      "holidays": ["2026-12-25", "2027-01-26"]
+    }
+  ]
+}

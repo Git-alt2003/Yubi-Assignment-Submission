@@ -1,0 +1,47 @@
+{
+  "description": "Synthetic sample market snapshot for deterministic yield-based bond pricing",
+  "bonds": [
+    {
+      "yieldAnnual": 0.0684,
+      "termSheet": {
+        "id": "SYN-IN-10Y-718",
+        "name": "7.18% Sovereign Benchmark 2033",
+        "isin": "IN0020230085",
+        "currency": "INR",
+        "faceValue": 1000,
+        "couponRate": 0.0718,
+        "frequency": 2,
+        "dayCount": "ACT/ACT_ICMA",
+        "businessDayConvention": "MODIFIED_FOLLOWING",
+        "issueDate": "2023-08-14",
+        "maturityDate": "2033-08-14",
+        "settlementDate": "2026-12-07",
+        "eomRule": true,
+        "holidays": ["2026-12-25", "2027-01-26", "2028-01-26"]
+      }
+    },
+    {
+      "yieldAnnual": 0.0845,
+      "termSheet": {
+        "id": "SYN-CORP-STEP-31",
+        "name": "8.10% -> 8.85% Step-Up Senior Note 2031",
+        "isin": "INE001A07SYN2",
+        "currency": "INR",
+        "faceValue": 1000,
+        "couponRate": 0.081,
+        "frequency": 2,
+        "dayCount": "30/360_US",
+        "businessDayConvention": "FOLLOWING",
+        "issueDate": "2024-06-30",
+        "maturityDate": "2031-06-30",
+        "settlementDate": "2026-12-07",
+        "eomRule": true,
+        "holidays": ["2027-01-26"],
+        "stepCoupons": [
+          { "effectiveDate": "2027-06-30", "annualRate": 0.085 },
+          { "effectiveDate": "2029-06-30", "annualRate": 0.0885 }
+        ]
+      }
+    }
+  ]
+}

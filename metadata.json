@@ -1,0 +1,6 @@
+{
+  "name": "PrecisionBond — High-Precision Bond Pricing Engine",
+  "description": "Deterministic 50-digit fixed-income pricing engine with day-count conventions, cash-flow schedules, zero-curve valuation, demand elasticity, and invariant verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

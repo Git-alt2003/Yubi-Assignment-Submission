@@ -1,0 +1,13 @@
+{
+  "description": "Synthetic primary issuance bid-book observations for log-log elasticity estimation",
+  "observations": [
+    { "id": "d1", "label": "Bid Bucket 98.25", "price": 98.25, "quantity": 420.0 },
+    { "id": "d2", "label": "Bid Bucket 98.75", "price": 98.75, "quantity": 396.5 },
+    { "id": "d3", "label": "Bid Bucket 99.25", "price": 99.25, "quantity": 374.0 },
+    { "id": "d4", "label": "Bid Bucket 99.75", "price": 99.75, "quantity": 353.2 },
+    { "id": "d5", "label": "Bid Bucket 100.25", "price": 100.25, "quantity": 332.8 },
+    { "id": "d6", "label": "Bid Bucket 100.75", "price": 100.75, "quantity": 314.1 },
+    { "id": "d7", "label": "Bid Bucket 101.25", "price": 101.25, "quantity": 295.4 },
+    { "id": "d8", "label": "Bid Bucket 101.75", "price": 101.75, "quantity": 279.0 }
+  ]
+}
